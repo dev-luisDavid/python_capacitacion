@@ -1,0 +1,7 @@
+[
+  {"id": "INC-101", "servicio": "API-Pagos", "severidad": "alta", "minutos_caida": 45, "resuelto": true},
+  {"id": "INC-102", "servicio": "Portal-Web", "severidad": "baja", "minutos_caida": 10, "resuelto": true},
+  {"id": "INC-103", "servicio": "Base-Datos", "severidad": "alta", "minutos_caida": 120, "resuelto": false},
+  {"id": "INC-104", "servicio": "API-Pagos", "severidad": "media", "minutos_caida": 25, "resuelto": true},
+  {"id": "INC-105", "servicio": "Auth-Service", "severidad": "alta", "minutos_caida": 60, "resuelto": true}
+]
