@@ -1,0 +1,38 @@
+[project]
+name = "lab-01"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "dev-luisDavid",email = "luisdavidarensven@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "lab_01", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "black (>=26.10.1,<27.0.0)",
+    "isort (>=9.0.2,<10.0.0)",
+    "ruff (>=0.17.6,<0.18.0)",
+    "pre-commit (>=4.7.0,<5.0.0)"
+]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
