@@ -1,0 +1,6 @@
+enlace_id,sitio,latencia_ms,disponibilidad,estado
+LNK-01,Sucursal-Norte,24.5,99.98,activo
+LNK-02,Sucursal-Sur,185.2,97.40,degradado
+LNK-03,Matriz-CDMX,12.1,99.99,activo
+LNK-04,Nodo-Bajio,error_lectura,0.0,caido
+LNK-05,Sucursal-Oeste,48.0,99.50,activo

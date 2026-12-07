@@ -1,0 +1,11 @@
+{
+  "generado_en": "2026-12-07T15:59:47.085983+00:00",
+  "total_registros": 5,
+  "registros_omitidos_latencia": 1,
+  "latencia_promedio_ms": 67.45,
+  "conteo_por_estado": {
+    "activo": 3,
+    "degradado": 1,
+    "caido": 1
+  }
+}
